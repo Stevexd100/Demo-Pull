@@ -1,0 +1,15 @@
+/workspaces/Demo-Pull/bin/Debug/net10.0/Pull
+/workspaces/Demo-Pull/bin/Debug/net10.0/Pull.deps.json
+/workspaces/Demo-Pull/bin/Debug/net10.0/Pull.runtimeconfig.json
+/workspaces/Demo-Pull/bin/Debug/net10.0/Pull.dll
+/workspaces/Demo-Pull/bin/Debug/net10.0/Pull.pdb
+/workspaces/Demo-Pull/obj/Debug/net10.0/Pull.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/Demo-Pull/obj/Debug/net10.0/Pull.AssemblyInfoInputs.cache
+/workspaces/Demo-Pull/obj/Debug/net10.0/Pull.AssemblyInfo.cs
+/workspaces/Demo-Pull/obj/Debug/net10.0/Pull.csproj.CoreCompileInputs.cache
+/workspaces/Demo-Pull/obj/Debug/net10.0/Pull.sourcelink.json
+/workspaces/Demo-Pull/obj/Debug/net10.0/Pull.dll
+/workspaces/Demo-Pull/obj/Debug/net10.0/refint/Pull.dll
+/workspaces/Demo-Pull/obj/Debug/net10.0/Pull.pdb
+/workspaces/Demo-Pull/obj/Debug/net10.0/Pull.genruntimeconfig.cache
+/workspaces/Demo-Pull/obj/Debug/net10.0/ref/Pull.dll
